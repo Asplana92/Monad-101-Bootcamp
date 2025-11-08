@@ -116,6 +116,8 @@
 4. [Monad 的安全优势](https://gmonad.cc/blogs/2)  
 5. [浅析  MonadBFT](https://gmonad.cc/blogs/4)
 6. [用 Scaffold-Eth-Monad 开发 Dapp](https://docs.monad.xyz/guides/scaffold-eth-monad)  
+7. [Apple Silicon DevNet setup (Docker on macOS M1/M2/M3/M4)](./learn/apple-silicon-setup.md)
+
 
 #### Dapp 
 
